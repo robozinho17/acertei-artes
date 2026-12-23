@@ -5,7 +5,7 @@
   {
    "id": "p02",
    "tipo": "post",
-   "quando": "2026-12-23T18:00:00-03:00",
+   "quando": "2026-12-23T17:50:00-03:00",
    "titulo": "Quem é você no grupo da família?",
    "telas": [
     "p02-1.jpg",
@@ -22,7 +22,7 @@
   {
    "id": "s02",
    "tipo": "story",
-   "quando": "2026-12-23T18:00:00-03:00",
+   "quando": "2026-12-23T17:50:00-03:00",
    "titulo": "Bingo do grupo da família",
    "telas": [
     "s02.jpg"
