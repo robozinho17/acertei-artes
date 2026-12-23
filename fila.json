@@ -5,7 +5,7 @@
   {
    "id": "p02",
    "tipo": "post",
-   "quando": "2026-12-24T09:00:00-03:00",
+   "quando": "2026-12-23T18:00:00-03:00",
    "titulo": "Quem é você no grupo da família?",
    "telas": [
     "p02-1.jpg",
@@ -20,18 +20,18 @@
    "depois": "Todo grupo da família tem esses cinco. Se você não sabe de quem é o áudio de quatro minutos, temos uma notícia. É seu.\n\nManda lá e deixa a família votar. Hoje o grupo está movimentado mesmo.\n\nPra acabar com a discussão: o quiz “Quem é você no grupo da família?” tem cinco perguntas e está no link da bio.\n\n#grupodafamilia #humor #familia #whatsapp"
   },
   {
-   "id": "s19",
+   "id": "s02",
    "tipo": "story",
-   "quando": "2026-12-24T11:00:00-03:00",
-   "titulo": "Bingo da ceia",
+   "quando": "2026-12-23T18:00:00-03:00",
+   "titulo": "Bingo do grupo da família",
    "telas": [
-    "s19.jpg"
+    "s02.jpg"
    ]
   },
   {
    "id": "p16",
    "tipo": "post",
-   "quando": "2026-12-24T12:00:00-03:00",
+   "quando": "2026-12-23T20:00:00-03:00",
    "titulo": "Que tipo de pessoa você é dando presente?",
    "telas": [
     "p16-1.jpg",
@@ -44,6 +44,15 @@
    ],
    "antes": "Tem quem comprou em outubro. E tem quem está lendo isso na fila do shopping.\n\nQual dos cinco é você? E qual é o pior de receber? Marca quem já te deu um presente assim.\n\n#presente #natal #amigosecreto #humor",
    "depois": "Tem quem comprou em outubro. E tem quem está lendo isso na fila do shopping.\n\nQual dos cinco é você? E qual é o pior de receber? Marca quem já te deu um presente assim.\n\nNa dúvida entre dois, faz o quiz “Que tipo de pessoa você é dando presente?”. Link na bio.\n\n#presente #natal #amigosecreto #humor"
+  },
+  {
+   "id": "s19",
+   "tipo": "story",
+   "quando": "2026-12-24T11:00:00-03:00",
+   "titulo": "Bingo da ceia",
+   "telas": [
+    "s19.jpg"
+   ]
   },
   {
    "id": "p21",
@@ -265,12 +274,12 @@
    ]
   },
   {
-   "id": "s02",
+   "id": "s13",
    "tipo": "story",
    "quando": "2027-01-03T11:00:00-03:00",
-   "titulo": "Bingo do grupo da família",
+   "titulo": "Quem eu chamo quando…",
    "telas": [
-    "s02.jpg"
+    "s13.jpg"
    ]
   },
   {
@@ -448,15 +457,6 @@
    ],
    "antes": "“Não precisa de nada.” E lá vai você, sem pista nenhuma, faltando dois dias.\n\nQuem é essa pessoa na sua família? Manda pra quem racha o presente com você.\n\n#presente #aniversario #familia #humor",
    "depois": "“Não precisa de nada.” E lá vai você, sem pista nenhuma, faltando dois dias.\n\nQuem é essa pessoa na sua família? Manda pra quem racha o presente com você.\n\nO quiz do link da bio foi feito pra gente assim: você responde sobre a pessoa e sai com a ideia.\n\n#presente #aniversario #familia #humor"
-  },
-  {
-   "id": "s13",
-   "tipo": "story",
-   "quando": "2027-01-11T12:00:00-03:00",
-   "titulo": "Quem eu chamo quando…",
-   "telas": [
-    "s13.jpg"
-   ]
   },
   {
    "id": "s15",
