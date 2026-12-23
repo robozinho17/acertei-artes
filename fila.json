@@ -1,0 +1,471 @@
+{
+ "liberado": false,
+ "site_no_ar": false,
+ "itens": [
+  {
+   "id": "p02",
+   "tipo": "post",
+   "quando": "2026-12-24T09:00:00-03:00",
+   "titulo": "Quem é você no grupo da família?",
+   "telas": [
+    "p02-1.jpg",
+    "p02-2.jpg",
+    "p02-3.jpg",
+    "p02-4.jpg",
+    "p02-5.jpg",
+    "p02-6.jpg",
+    "p02-7.jpg"
+   ],
+   "antes": "Todo grupo da família tem esses cinco. Se você não sabe de quem é o áudio de quatro minutos, temos uma notícia. É seu.\n\nManda lá e deixa a família votar. Hoje o grupo está movimentado mesmo.\n\n#grupodafamilia #humor #familia #whatsapp",
+   "depois": "Todo grupo da família tem esses cinco. Se você não sabe de quem é o áudio de quatro minutos, temos uma notícia. É seu.\n\nManda lá e deixa a família votar. Hoje o grupo está movimentado mesmo.\n\nPra acabar com a discussão: o quiz “Quem é você no grupo da família?” tem cinco perguntas e está no link da bio.\n\n#grupodafamilia #humor #familia #whatsapp"
+  },
+  {
+   "id": "s19",
+   "tipo": "story",
+   "quando": "2026-12-24T11:00:00-03:00",
+   "titulo": "Bingo da ceia",
+   "telas": [
+    "s19.jpg"
+   ]
+  },
+  {
+   "id": "p16",
+   "tipo": "post",
+   "quando": "2026-12-24T12:00:00-03:00",
+   "titulo": "Que tipo de pessoa você é dando presente?",
+   "telas": [
+    "p16-1.jpg",
+    "p16-2.jpg",
+    "p16-3.jpg",
+    "p16-4.jpg",
+    "p16-5.jpg",
+    "p16-6.jpg",
+    "p16-7.jpg"
+   ],
+   "antes": "Tem quem comprou em outubro. E tem quem está lendo isso na fila do shopping.\n\nQual dos cinco é você? E qual é o pior de receber? Marca quem já te deu um presente assim.\n\n#presente #natal #amigosecreto #humor",
+   "depois": "Tem quem comprou em outubro. E tem quem está lendo isso na fila do shopping.\n\nQual dos cinco é você? E qual é o pior de receber? Marca quem já te deu um presente assim.\n\nNa dúvida entre dois, faz o quiz “Que tipo de pessoa você é dando presente?”. Link na bio.\n\n#presente #natal #amigosecreto #humor"
+  },
+  {
+   "id": "p21",
+   "tipo": "post",
+   "quando": "2026-12-24T17:00:00-03:00",
+   "titulo": "Quem é você abrindo presente?",
+   "telas": [
+    "p21-1.jpg",
+    "p21-2.jpg",
+    "p21-3.jpg",
+    "p21-4.jpg",
+    "p21-5.jpg",
+    "p21-6.jpg",
+    "p21-7.jpg"
+   ],
+   "antes": "Daqui a pouco começa: um rasga, outro dobra o papel e alguém chora no cartão.\n\nManda antes de abrir os presentes. Depois confere quem é quem.\n\n#presente #natal #familia #humor",
+   "depois": "Daqui a pouco começa: um rasga, outro dobra o papel e alguém chora no cartão.\n\nManda antes de abrir os presentes. Depois confere quem é quem.\n\nE pra acertar no próximo, tem o quiz do presente no link da bio.\n\n#presente #natal #familia #humor"
+  },
+  {
+   "id": "s14",
+   "tipo": "story",
+   "quando": "2026-12-25T10:00:00-03:00",
+   "titulo": "Bingo de quem dá presente",
+   "telas": [
+    "s14.jpg"
+   ]
+  },
+  {
+   "id": "p11",
+   "tipo": "post",
+   "quando": "2026-12-25T12:00:00-03:00",
+   "titulo": "Contrato do Potinho",
+   "telas": [
+    "p11-1.jpg"
+   ],
+   "antes": "Antes de liberar as sobras, todo mundo assina.\n\nManda pra quem sai daí hoje com um pote seu. A tampa também tem que voltar.\n\n#sobrasdenatal #cozinha #familia #humor",
+   "depois": "Antes de liberar as sobras, todo mundo assina.\n\nManda pra quem sai daí hoje com um pote seu. A tampa também tem que voltar.\n\n#sobrasdenatal #cozinha #familia #humor"
+  },
+  {
+   "id": "s09",
+   "tipo": "story",
+   "quando": "2026-12-26T10:00:00-03:00",
+   "titulo": "Devolve meu pote",
+   "telas": [
+    "s09.jpg"
+   ]
+  },
+  {
+   "id": "p07",
+   "tipo": "post",
+   "quando": "2026-12-26T12:00:00-03:00",
+   "titulo": "Tem elogio que precisa de legenda",
+   "telas": [
+    "p07-1.jpg",
+    "p07-2.jpg",
+    "p07-3.jpg",
+    "p07-4.jpg",
+    "p07-5.jpg",
+    "p07-6.jpg",
+    "p07-7.jpg"
+   ],
+   "antes": "“Nossa, que diferente!” Quem abriu presente esta semana sabe do que a gente está falando.\n\nQual dessas você ouviu? E qual você falou? Pode confessar, ninguém da família está vendo.\n\n#presente #humor #familia #amigosecreto",
+   "depois": "“Nossa, que diferente!” Quem abriu presente esta semana sabe do que a gente está falando.\n\nQual dessas você ouviu? E qual você falou? Pode confessar, ninguém da família está vendo.\n\n#presente #humor #familia #amigosecreto"
+  },
+  {
+   "id": "p01",
+   "tipo": "post",
+   "quando": "2026-12-27T10:00:00-03:00",
+   "titulo": "Domingo, 10h (a casa)",
+   "telas": [
+    "p01-1.jpg"
+   ],
+   "antes": "Domingo, 10h da manhã, e cada cômodo da casa está numa fase diferente da vida.\n\nQuem é quem na sua? Marca todo mundo. Quem está dormindo vê depois.\n\n#domingo #familia #casa #humor",
+   "depois": "Domingo, 10h da manhã, e cada cômodo da casa está numa fase diferente da vida.\n\nQuem é quem na sua? Marca todo mundo. Quem está dormindo vê depois.\n\n#domingo #familia #casa #humor"
+  },
+  {
+   "id": "s07",
+   "tipo": "story",
+   "quando": "2026-12-27T12:00:00-03:00",
+   "titulo": "Bingo do almoço de domingo",
+   "telas": [
+    "s07.jpg"
+   ]
+  },
+  {
+   "id": "p10",
+   "tipo": "post",
+   "quando": "2026-12-28T08:00:00-03:00",
+   "titulo": "As cinco fases antes do café",
+   "telas": [
+    "p10-1.jpg",
+    "p10-2.jpg",
+    "p10-3.jpg",
+    "p10-4.jpg",
+    "p10-5.jpg",
+    "p10-6.jpg"
+   ],
+   "antes": "Antes do café existe um corpo. A pessoa chega uns vinte minutos depois.\n\nEm que fase você está agora?\n\n#cafe #segundafeira #bomdia #humor",
+   "depois": "Antes do café existe um corpo. A pessoa chega uns vinte minutos depois.\n\nEm que fase você está agora?\n\n#cafe #segundafeira #bomdia #humor"
+  },
+  {
+   "id": "s08",
+   "tipo": "story",
+   "quando": "2026-12-28T09:00:00-03:00",
+   "titulo": "Seu nível de segunda",
+   "telas": [
+    "s08.jpg"
+   ]
+  },
+  {
+   "id": "s18",
+   "tipo": "story",
+   "quando": "2026-12-29T12:00:00-03:00",
+   "titulo": "Caixa bonita vazia: guarda ou joga?",
+   "telas": [
+    "s18.jpg"
+   ]
+  },
+  {
+   "id": "p03",
+   "tipo": "post",
+   "quando": "2026-12-29T18:00:00-03:00",
+   "titulo": "Já Já Eu Sento",
+   "telas": [
+    "p03-1.jpg"
+   ],
+   "antes": "“Já já eu sento.” Dita às 10h da manhã, essa frase tem validade de uns três dias.\n\nTodo mundo conhece alguém assim. Manda pra essa pessoa. Ela vai ler em pé.\n\n#tirinha #mae #familia #humor",
+   "depois": "“Já já eu sento.” Dita às 10h da manhã, essa frase tem validade de uns três dias.\n\nTodo mundo conhece alguém assim. Manda pra essa pessoa. Ela vai ler em pé.\n\nE se faltou o presente dessa pessoa, o quiz do link da bio ajuda a achar.\n\n#tirinha #mae #familia #humor"
+  },
+  {
+   "id": "s10",
+   "tipo": "story",
+   "quando": "2026-12-30T10:00:00-03:00",
+   "titulo": "Pra sair de casa: tudo ou só a chave?",
+   "telas": [
+    "s10.jpg"
+   ]
+  },
+  {
+   "id": "p15",
+   "tipo": "post",
+   "quando": "2026-12-30T12:00:00-03:00",
+   "titulo": "Mala pra dois dias",
+   "telas": [
+    "p15-1.jpg"
+   ],
+   "antes": "Mala pra dois dias: dez looks, dois tênis e um casaco, porque à noite esfria.\n\nUsou uma camiseta.\n\nManda pra quem está sentando em cima da mala neste momento.\n\n#viagem #mala #reveillon #humor",
+   "depois": "Mala pra dois dias: dez looks, dois tênis e um casaco, porque à noite esfria.\n\nUsou uma camiseta.\n\nManda pra quem está sentando em cima da mala neste momento.\n\n#viagem #mala #reveillon #humor"
+  },
+  {
+   "id": "p22",
+   "tipo": "post",
+   "quando": "2026-12-31T14:00:00-03:00",
+   "titulo": "O grupo às 23h58",
+   "telas": [
+    "p22-1.jpg"
+   ],
+   "antes": "23h58. Um já contou até zero, outro ainda procura o abridor.\n\nMarca quem é quem na sua virada. Quem dormiu às 22h vê amanhã.\n\n#anonovo #reveillon #amigos #humor",
+   "depois": "23h58. Um já contou até zero, outro ainda procura o abridor.\n\nMarca quem é quem na sua virada. Quem dormiu às 22h vê amanhã.\n\n#anonovo #reveillon #amigos #humor"
+  },
+  {
+   "id": "s20",
+   "tipo": "story",
+   "quando": "2026-12-31T17:00:00-03:00",
+   "titulo": "Virada: até de manhã ou já dormi?",
+   "telas": [
+    "s20.jpg"
+   ]
+  },
+  {
+   "id": "s11",
+   "tipo": "story",
+   "quando": "2027-01-01T11:00:00-03:00",
+   "titulo": "Já sentou hoje?",
+   "telas": [
+    "s11.jpg"
+   ]
+  },
+  {
+   "id": "p14",
+   "tipo": "post",
+   "quando": "2027-01-01T14:00:00-03:00",
+   "titulo": "Até onde alguém vai pra não sair de casa?",
+   "telas": [
+    "p14-1.jpg",
+    "p14-2.jpg",
+    "p14-3.jpg",
+    "p14-4.jpg",
+    "p14-5.jpg",
+    "p14-6.jpg"
+   ],
+   "antes": "Dia 1º de janeiro. Em que nível de sofá você se encontra?\n\n1, 2, 3, 4 ou 5. Se passou do 5, pisca duas vezes que alguém leva água.\n\n#feriado #sofa #preguica #humor",
+   "depois": "Dia 1º de janeiro. Em que nível de sofá você se encontra?\n\n1, 2, 3, 4 ou 5. Se passou do 5, pisca duas vezes que alguém leva água.\n\n#feriado #sofa #preguica #humor"
+  },
+  {
+   "id": "p24",
+   "tipo": "post",
+   "quando": "2027-01-02T11:00:00-03:00",
+   "titulo": "Toda viagem em grupo tem esses cinco",
+   "telas": [
+    "p24-1.jpg",
+    "p24-2.jpg",
+    "p24-3.jpg",
+    "p24-4.jpg",
+    "p24-5.jpg",
+    "p24-6.jpg",
+    "p24-7.jpg"
+   ],
+   "antes": "Toda viagem em grupo tem a pessoa da planilha e a pessoa que faz a da planilha chorar.\n\nQual dos cinco é o mais difícil de aguentar? Manda no grupo da viagem e deixa o povo decidir.\n\n#viagem #amigos #ferias #humor",
+   "depois": "Toda viagem em grupo tem a pessoa da planilha e a pessoa que faz a da planilha chorar.\n\nQual dos cinco é o mais difícil de aguentar? Manda no grupo da viagem e deixa o povo decidir.\n\n#viagem #amigos #ferias #humor"
+  },
+  {
+   "id": "s01",
+   "tipo": "story",
+   "quando": "2027-01-02T14:00:00-03:00",
+   "titulo": "Quem é você hoje?",
+   "telas": [
+    "s01.jpg"
+   ]
+  },
+  {
+   "id": "s02",
+   "tipo": "story",
+   "quando": "2027-01-03T11:00:00-03:00",
+   "titulo": "Bingo do grupo da família",
+   "telas": [
+    "s02.jpg"
+   ]
+  },
+  {
+   "id": "p04",
+   "tipo": "post",
+   "quando": "2027-01-03T18:00:00-03:00",
+   "titulo": "“Vou mandar um áudio rapidinho”",
+   "telas": [
+    "p04-1.jpg"
+   ],
+   "antes": "Resumo do áudio: é às oito.\n\nManda pra quem começa com “vou ser breve”. A resposta deve vir em áudio.\n\n#audio #whatsapp #amizade #humor",
+   "depois": "Resumo do áudio: é às oito.\n\nManda pra quem começa com “vou ser breve”. A resposta deve vir em áudio.\n\n#audio #whatsapp #amizade #humor"
+  },
+  {
+   "id": "s16",
+   "tipo": "story",
+   "quando": "2027-01-04T12:00:00-03:00",
+   "titulo": "Vale 1 conserto em casa",
+   "telas": [
+    "s16.jpg"
+   ]
+  },
+  {
+   "id": "p18",
+   "tipo": "post",
+   "quando": "2027-01-04T18:00:00-03:00",
+   "titulo": "Deixa Que Eu Resolvo (a prateleira)",
+   "telas": [
+    "p18-1.jpg"
+   ],
+   "antes": "Primeira segunda do ano, e a prateleira já entrou na lista de novo.\n\nO que está esperando conserto na sua casa? Pode pôr o mês em que prometeram.\n\n#tirinha #casa #reforma #humor",
+   "depois": "Primeira segunda do ano, e a prateleira já entrou na lista de novo.\n\nO que está esperando conserto na sua casa? Pode pôr o mês em que prometeram.\n\n#tirinha #casa #reforma #humor"
+  },
+  {
+   "id": "s03",
+   "tipo": "story",
+   "quando": "2027-01-05T12:00:00-03:00",
+   "titulo": "Acabou a luz: lanterna ou cama?",
+   "telas": [
+    "s03.jpg"
+   ]
+  },
+  {
+   "id": "p05",
+   "tipo": "post",
+   "quando": "2027-01-05T18:00:00-03:00",
+   "titulo": "Ih, acabou a luz",
+   "telas": [
+    "p05-1.jpg",
+    "p05-2.jpg",
+    "p05-3.jpg",
+    "p05-4.jpg",
+    "p05-5.jpg",
+    "p05-6.jpg",
+    "p05-7.jpg",
+    "p05-8.jpg"
+   ],
+   "antes": "Acabou a luz. Em dez segundos cada pessoa da casa mostra quem é.\n\nVocê seria qual? E quem já está com a lanterna na mão?\n\n#acaboualuz #familia #humor #casa",
+   "depois": "Acabou a luz. Em dez segundos cada pessoa da casa mostra quem é.\n\nVocê seria qual? E quem já está com a lanterna na mão?\n\nSão nove perfis no total. Pra ver qual é o da sua mãe, do seu amor ou do seu amigo, tem o quiz do presente no link da bio.\n\n#acaboualuz #familia #humor #casa"
+  },
+  {
+   "id": "s17",
+   "tipo": "story",
+   "quando": "2027-01-06T12:00:00-03:00",
+   "titulo": "Bilhete de hoje",
+   "telas": [
+    "s17.jpg"
+   ]
+  },
+  {
+   "id": "p12",
+   "tipo": "post",
+   "quando": "2027-01-06T18:00:00-03:00",
+   "titulo": "A bolsa que resolve tudo",
+   "telas": [
+    "p12-1.jpg"
+   ],
+   "antes": "Caiu botão, deu dor de cabeça, esfriou, acabou a bateria. Alguém abre a bolsa e pronto.\n\nQual é a coisa mais inesperada que já saiu dessa bolsa?\n\n#bolsa #mae #amizade #humor",
+   "depois": "Caiu botão, deu dor de cabeça, esfriou, acabou a bateria. Alguém abre a bolsa e pronto.\n\nQual é a coisa mais inesperada que já saiu dessa bolsa?\n\n#bolsa #mae #amizade #humor"
+  },
+  {
+   "id": "p06",
+   "tipo": "post",
+   "quando": "2027-01-07T18:00:00-03:00",
+   "titulo": "Só Mais Um Capítulo",
+   "telas": [
+    "p06-1.jpg"
+   ],
+   "antes": "Hoje é Dia do Leitor. Parabéns pra quem foi dormir às três dizendo que o capítulo era curto.\n\nQual livro já te deixou assim? Ou série, a gente não conta.\n\n#diadoleitor #livros #leitura #tirinha",
+   "depois": "Hoje é Dia do Leitor. Parabéns pra quem foi dormir às três dizendo que o capítulo era curto.\n\nQual livro já te deixou assim? Ou série, a gente não conta.\n\n#diadoleitor #livros #leitura #tirinha"
+  },
+  {
+   "id": "s04",
+   "tipo": "story",
+   "quando": "2027-01-07T22:00:00-03:00",
+   "titulo": "Vai dormir",
+   "telas": [
+    "s04.jpg"
+   ]
+  },
+  {
+   "id": "p23",
+   "tipo": "post",
+   "quando": "2027-01-08T12:00:00-03:00",
+   "titulo": "“Vamos marcar!”",
+   "telas": [
+    "p23-1.jpg",
+    "p23-2.jpg",
+    "p23-3.jpg",
+    "p23-4.jpg",
+    "p23-5.jpg",
+    "p23-6.jpg",
+    "p23-7.jpg"
+   ],
+   "antes": "“Vamos marcar!” é a frase brasileira com menos data marcada.\n\nManda pra quem fala isso desde 2021. Se responder “vamos!”, já pergunta o dia.\n\n#amizade #sextou #amigos #humor",
+   "depois": "“Vamos marcar!” é a frase brasileira com menos data marcada.\n\nManda pra quem fala isso desde 2021. Se responder “vamos!”, já pergunta o dia.\n\n#amizade #sextou #amigos #humor"
+  },
+  {
+   "id": "s12",
+   "tipo": "story",
+   "quando": "2027-01-08T17:00:00-03:00",
+   "titulo": "Sexta à noite: rua ou pijama?",
+   "telas": [
+    "s12.jpg"
+   ]
+  },
+  {
+   "id": "s06",
+   "tipo": "story",
+   "quando": "2027-01-09T10:00:00-03:00",
+   "titulo": "Vale 1 presente só de aniversário",
+   "telas": [
+    "s06.jpg"
+   ]
+  },
+  {
+   "id": "p09",
+   "tipo": "post",
+   "quando": "2027-01-09T11:00:00-03:00",
+   "titulo": "Manda pra quem diz que te conhece",
+   "telas": [
+    "p09-1.jpg",
+    "p09-2.jpg",
+    "p09-3.jpg",
+    "p09-4.jpg",
+    "p09-5.jpg",
+    "p09-6.jpg",
+    "p09-7.jpg"
+   ],
+   "antes": "Cinco perguntas pra quem vive dizendo “eu te conheço”.\n\nManda, espera as respostas e corrige sem dó. Quem errar a do presente paga o lanche.\n\n#amizade #casal #desafio #perguntas",
+   "depois": "Cinco perguntas pra quem vive dizendo “eu te conheço”.\n\nManda, espera as respostas e corrige sem dó. Quem errar a do presente paga o lanche.\n\nQuer fazer direito? No link da bio você responde primeiro e manda o desafio “Quem te conhece de verdade?”. A pessoa tenta adivinhar.\n\n#amizade #casal #desafio #perguntas"
+  },
+  {
+   "id": "s05",
+   "tipo": "story",
+   "quando": "2027-01-10T12:00:00-03:00",
+   "titulo": "Meu grupo da família (preencher)",
+   "telas": [
+    "s05.jpg"
+   ]
+  },
+  {
+   "id": "p13",
+   "tipo": "post",
+   "quando": "2027-01-10T18:00:00-03:00",
+   "titulo": "Tem gente impossível de presentear",
+   "telas": [
+    "p13-1.jpg",
+    "p13-2.jpg",
+    "p13-3.jpg",
+    "p13-4.jpg",
+    "p13-5.jpg",
+    "p13-6.jpg",
+    "p13-7.jpg"
+   ],
+   "antes": "“Não precisa de nada.” E lá vai você, sem pista nenhuma, faltando dois dias.\n\nQuem é essa pessoa na sua família? Manda pra quem racha o presente com você.\n\n#presente #aniversario #familia #humor",
+   "depois": "“Não precisa de nada.” E lá vai você, sem pista nenhuma, faltando dois dias.\n\nQuem é essa pessoa na sua família? Manda pra quem racha o presente com você.\n\nO quiz do link da bio foi feito pra gente assim: você responde sobre a pessoa e sai com a ideia.\n\n#presente #aniversario #familia #humor"
+  },
+  {
+   "id": "s13",
+   "tipo": "story",
+   "quando": "2027-01-11T12:00:00-03:00",
+   "titulo": "Quem eu chamo quando…",
+   "telas": [
+    "s13.jpg"
+   ]
+  },
+  {
+   "id": "s15",
+   "tipo": "story",
+   "quando": "2027-01-18T10:00:00-03:00",
+   "titulo": "Hoje é o Dia do Riso",
+   "telas": [
+    "s15.jpg"
+   ]
+  }
+ ]
+}
