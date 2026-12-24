@@ -12,7 +12,7 @@ concurrency: { group: postar, cancel-in-progress: false }
 jobs:
   postar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25   # Reel pode levar 9 min processando
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
