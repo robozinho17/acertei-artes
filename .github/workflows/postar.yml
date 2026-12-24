@@ -1,9 +1,13 @@
-# Vai em .github/workflows/postar.yml do repositório do acertei. (ainda não criado)
+# Vai em .github/workflows/postar.yml do repositório do acertei.
 name: Postar no Instagram
 on:
   schedule:
-    - cron: "7 10-23 * * *"   # 7h07 às 20h07 em São Paulo
-    - cron: "7 0,1 * * *"     # 21h07 e 22h07
+    # A cada 10 min porque o GitHub pula muita rodada (24/12: de hora em hora ele fez 3 em 24 h). Rodada sem nada vencido não posta.
+    - cron: "3-59/10 10-23 * * *"   # 7h às 20h em São Paulo
+    - cron: "3-59/10 0,1 * * *"     # 21h e 22h
+  push:
+    branches: [main]
+    paths: [fila.json, .github/workflows/postar.yml]   # mudou a fila: roda na hora
   workflow_dispatch:
     inputs:
       teste: { description: "Só mostrar o que faria", type: boolean, default: true }
