@@ -1,0 +1,90 @@
+{
+ "dias": {
+  "2026-12-25": {
+   "seguidores": 0,
+   "seguindo": 3,
+   "posts": 6
+  }
+ },
+ "itens": {
+  "p02": {
+   "tipo": "post",
+   "saiu": "2026-12-23T17:54",
+   "medido": "2026-12-25T19:23",
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "follows": 0,
+   "profile_visits": 0
+  },
+  "p16": {
+   "tipo": "post",
+   "saiu": "2026-12-23T22:22",
+   "medido": "2026-12-25T19:23",
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "follows": 0,
+   "profile_visits": 0
+  },
+  "p25": {
+   "tipo": "post",
+   "saiu": "2026-12-24T14:13",
+   "medido": "2026-12-25T19:23",
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "follows": 0,
+   "profile_visits": 0
+  },
+  "p21": {
+   "tipo": "post",
+   "saiu": "2026-12-24T17:23",
+   "medido": "2026-12-25T19:23",
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "follows": 0,
+   "profile_visits": 0
+  },
+  "p11": {
+   "tipo": "post",
+   "saiu": "2026-12-25T12:01",
+   "medido": "2026-12-25T19:23",
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "follows": 0,
+   "profile_visits": 0
+  },
+  "p61": {
+   "tipo": "post",
+   "saiu": "2026-12-25T18:01",
+   "medido": "2026-12-25T19:23",
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "follows": 0,
+   "profile_visits": 0
+  }
+ },
+ "medido_em": "2026-12-25T19:23-03:00"
+}
