@@ -32,7 +32,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: "17841461651999591"
-      - name: Garimpar posts pra comentar (2 vezes por dia, só leitura)
+      - name: Garimpar posts pra comentar (5 vezes por dia, só leitura)
         if: ${{ !inputs.teste }}
         continue-on-error: true
         run: python3 garimpar.py

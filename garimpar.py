@@ -1,6 +1,6 @@
 """Acha posts bons pra comentar e guarda em achados.enc. Só LÊ, pela API oficial: não segue, não curte, não comenta.
 
-  python garimpar.py        no GitHub, na carona do postar.yml, 2 vezes por dia (depois das 11h e das 18h)
+  python garimpar.py        no GitHub, na carona do postar.yml, 5 vezes por dia (depois das 9h, 12h, 15h, 18h e 21h)
   python garimpar.py --ja   garimpa agora
 De onde vem: PERFIS (business_discovery, só conta profissional). Busca por hashtag não dá: a Meta exige análise do app (testado 25/12).
 Fica: imagem ou carrossel de até 5 fotos (a folha junta num cartão só), de até 30 h. Vídeo não. O repositório é público, então o arquivo vai cifrado com
@@ -10,8 +10,10 @@ import datetime as d, json, os, pathlib, subprocess, sys
 from postar import chamar, FUSO
 
 AQUI = pathlib.Path(__file__).resolve().parent
-SAIDA, HORAS, IDADE_H = AQUI / "achados.enc", (11, 18), 30
+SAIDA, HORAS, IDADE_H = AQUI / "achados.enc", (9, 12, 15, 18, 21), 30
 PERFIS = "teoeominimundo umsabadoqualquer bichinhosdejardim quadrinhosacidos will.tirando niquel.nausea devaneioshq o_capirotinho andredahmer laertegenial m0derno99 funktoonapp ordemdashqs vinigressanahq gabsy_ferreira etctirinhas suncatty5 rugsillustra batatinhafantasma humoremtirinhas".split()
+# presente, casa e loja grande (Flavio, 25/12): quem comenta ali já está pensando em comprar
+PERFIS += "imaginarium lojaimaginarium uatt lojauatt buzzfeedbrasil mercadolivre mercadolivre.brasil shopee_br amazonbrasil magalu americanas tokstok camicado casasbahia riachuelo lojasrenner havaianas tramontinaoficial cacaushow oboticario naturabroficial hypeness".split()
 CAMPOS = "id,caption,media_type,media_url,permalink,timestamp,like_count,comments_count,children{media_type,media_url}"
 
 
@@ -32,7 +34,7 @@ def limpo(m, agora, **mais):
 
 
 def garimpar(conta, agora):
-    achados, contas, erros = {}, 0, {}
+    achados, contas, erros, falhou = {}, 0, {}, []
     def erro(onde, e):
         k = f"{onde}: {str(e)[:160]}"; erros[k] = erros.get(k, 0) + 1
     for p in PERFIS:
@@ -40,11 +42,11 @@ def garimpar(conta, agora):
             b = chamar("GET", conta, fields=f"business_discovery.username({p}){{followers_count,media.limit(6){{{CAMPOS}}}}}")["business_discovery"]; contas += 1
             for m in b.get("media", {}).get("data", []):
                 if serve(m, agora): achados[m["permalink"]] = limpo(m, agora, de=p, seguidores=b.get("followers_count"))
-        except Exception as e: erro("perfil", e)
+        except Exception as e: erro("perfil", e); falhou.append(p)
     # o registro é público: só contagem, nunca nome nem texto de ninguém
     print(f"perfis lidos {contas}/{len(PERFIS)}, posts que servem {len(achados)}")
     for k, n in erros.items(): print(f"  {n}x {k}")
-    return list(achados.values()), {"perfis": contas, "erros": erros}
+    return list(achados.values()), {"perfis": contas, "sem acesso": falhou, "erros": erros}
 
 
 def main():
