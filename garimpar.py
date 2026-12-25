@@ -2,7 +2,7 @@
 
   python garimpar.py        no GitHub, na carona do postar.yml, 2 vezes por dia (depois das 11h e das 18h)
   python garimpar.py --ja   garimpa agora
-De onde vem: PERFIS (business_discovery, só conta profissional) e TAGS (busca por hashtag, limite da Meta: 30 tags por 7 dias).
+De onde vem: PERFIS (business_discovery, só conta profissional). Busca por hashtag não dá: a Meta exige análise do app (testado 25/12).
 Fica: imagem ou carrossel de até 5 fotos (a folha junta num cartão só), de até 30 h. Vídeo não. O repositório é público, então o arquivo vai cifrado com
 garimpo.pem; a chave que abre fica só no PC. Ver a folha: folha.py.
 """
@@ -12,7 +12,6 @@ from postar import chamar, FUSO
 AQUI = pathlib.Path(__file__).resolve().parent
 SAIDA, HORAS, IDADE_H = AQUI / "achados.enc", (11, 18), 30
 PERFIS = "teoeominimundo umsabadoqualquer bichinhosdejardim quadrinhosacidos will.tirando niquel.nausea devaneioshq o_capirotinho andredahmer laertegenial m0derno99 funktoonapp ordemdashqs vinigressanahq gabsy_ferreira etctirinhas suncatty5 rugsillustra batatinhafantasma humoremtirinhas".split()
-TAGS = "tirinhasautorais quadrinhosnacionais tirinhasbrasileiras humordefamilia ilustracaobrasileira".split()
 CAMPOS = "id,caption,media_type,media_url,permalink,timestamp,like_count,comments_count,children{media_type,media_url}"
 
 
@@ -42,18 +41,10 @@ def garimpar(conta, agora):
             for m in b.get("media", {}).get("data", []):
                 if serve(m, agora): achados[m["permalink"]] = limpo(m, agora, de=p, seguidores=b.get("followers_count"))
         except Exception as e: erro("perfil", e)
-    tags = 0
-    for t in TAGS:
-        try:
-            i = chamar("GET", "ig_hashtag_search", user_id=conta, q=t)["data"][0]["id"]
-            for m in chamar("GET", f"{i}/recent_media", user_id=conta, fields=CAMPOS, limit=50).get("data", []):
-                if serve(m, agora): achados.setdefault(m["permalink"], limpo(m, agora, de="#" + t))
-            tags += 1
-        except Exception as e: erro("tag", e)
     # o registro é público: só contagem, nunca nome nem texto de ninguém
-    print(f"perfis lidos {contas}/{len(PERFIS)}, tags lidas {tags}/{len(TAGS)}, posts que servem {len(achados)}")
+    print(f"perfis lidos {contas}/{len(PERFIS)}, posts que servem {len(achados)}")
     for k, n in erros.items(): print(f"  {n}x {k}")
-    return list(achados.values()), {"perfis": contas, "tags": tags, "erros": erros}
+    return list(achados.values()), {"perfis": contas, "erros": erros}
 
 
 def main():
