@@ -7,7 +7,7 @@ on:
     - cron: "3-59/10 0,1 * * *"     # 21h e 22h
   push:
     branches: [main]
-    paths: [fila.json, medir.py, .github/workflows/postar.yml]   # mudou a fila: roda na hora
+    paths: [fila.json, medir.py, garimpar.py, .github/workflows/postar.yml]   # mudou a fila: roda na hora
   workflow_dispatch:
     inputs:
       teste: { description: "Só mostrar o que faria", type: boolean, default: true }
@@ -32,11 +32,18 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: "17841461651999591"
+      - name: Garimpar posts pra comentar (2 vezes por dia, só leitura)
+        if: ${{ !inputs.teste }}
+        continue-on-error: true
+        run: python3 garimpar.py
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: "17841461651999591"
       - name: Guardar o que já saiu
         if: always()
         run: |
           git config user.name "acertei-robo"; git config user.email "acertei-robo@users.noreply.github.com"
-          for f in estado.json numeros.json; do [ -f $f ] && git add $f; done
+          for f in estado.json numeros.json achados.enc garimpo.txt; do [ -f $f ] && git add $f; done
           git diff --cached --quiet && exit 0
           git commit -qm "Postado"
           for i in 1 2 3 4; do git push -q && exit 0; git pull -q --rebase; sleep $((i*5)); done
