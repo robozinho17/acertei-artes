@@ -9,13 +9,18 @@
    "seguidores": 0,
    "seguindo": 5,
    "posts": 8
+  },
+  "2026-12-27": {
+   "seguidores": 0,
+   "seguindo": 5,
+   "posts": 10
   }
  },
  "itens": {
   "p02": {
    "tipo": "post",
    "saiu": "2026-12-23T17:54",
-   "medido": "2026-12-26T21:01",
+   "medido": "2026-12-27T21:01",
    "views": 0,
    "reach": 0,
    "likes": 0,
@@ -28,7 +33,7 @@
   "p16": {
    "tipo": "post",
    "saiu": "2026-12-23T22:22",
-   "medido": "2026-12-26T21:01",
+   "medido": "2026-12-27T21:01",
    "views": 0,
    "reach": 0,
    "likes": 0,
@@ -41,7 +46,7 @@
   "p25": {
    "tipo": "post",
    "saiu": "2026-12-24T14:13",
-   "medido": "2026-12-26T21:01",
+   "medido": "2026-12-27T21:01",
    "views": 0,
    "reach": 0,
    "likes": 0,
@@ -54,7 +59,7 @@
   "p21": {
    "tipo": "post",
    "saiu": "2026-12-24T17:23",
-   "medido": "2026-12-26T21:01",
+   "medido": "2026-12-27T21:01",
    "views": 0,
    "reach": 0,
    "likes": 0,
@@ -67,7 +72,7 @@
   "p11": {
    "tipo": "post",
    "saiu": "2026-12-25T12:01",
-   "medido": "2026-12-26T21:01",
+   "medido": "2026-12-27T21:01",
    "views": 0,
    "reach": 0,
    "likes": 0,
@@ -80,7 +85,7 @@
   "p61": {
    "tipo": "post",
    "saiu": "2026-12-25T18:01",
-   "medido": "2026-12-26T21:01",
+   "medido": "2026-12-27T21:01",
    "views": 0,
    "reach": 0,
    "likes": 0,
@@ -93,7 +98,7 @@
   "p07": {
    "tipo": "post",
    "saiu": "2026-12-26T12:01",
-   "medido": "2026-12-26T21:01",
+   "medido": "2026-12-27T21:01",
    "views": 0,
    "reach": 0,
    "likes": 0,
@@ -106,15 +111,40 @@
   "r01": {
    "tipo": "reel",
    "saiu": "2026-12-26T19:01",
-   "medido": "2026-12-26T21:01",
+   "medido": "2026-12-27T21:01",
+   "views": 91,
+   "reach": 82,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "ig_reels_avg_watch_time": 3564
+  },
+  "p01": {
+   "tipo": "post",
+   "saiu": "2026-12-27T10:01",
+   "medido": "2026-12-27T21:01",
    "views": 0,
    "reach": 0,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
-   "ig_reels_avg_watch_time": 0
+   "follows": 0,
+   "profile_visits": 0
+  },
+  "r03": {
+   "tipo": "reel",
+   "saiu": "2026-12-27T18:01",
+   "medido": "2026-12-27T21:01",
+   "views": 159,
+   "reach": 118,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "ig_reels_avg_watch_time": 6201
   }
  },
- "medido_em": "2026-12-26T21:01-03:00"
+ "medido_em": "2026-12-27T21:01-03:00"
 }
