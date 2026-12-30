@@ -19,13 +19,18 @@
    "seguidores": 5,
    "seguindo": 17,
    "posts": 12
+  },
+  "2026-12-29": {
+   "seguidores": 8,
+   "seguindo": 19,
+   "posts": 14
   }
  },
  "itens": {
   "p02": {
    "tipo": "post",
    "saiu": "2026-12-23T17:54",
-   "medido": "2026-12-28T21:01",
+   "medido": "2026-12-29T21:02",
    "views": 0,
    "reach": 0,
    "likes": 0,
@@ -38,7 +43,7 @@
   "p16": {
    "tipo": "post",
    "saiu": "2026-12-23T22:22",
-   "medido": "2026-12-28T21:01",
+   "medido": "2026-12-29T21:02",
    "views": 0,
    "reach": 0,
    "likes": 0,
@@ -51,7 +56,7 @@
   "p25": {
    "tipo": "post",
    "saiu": "2026-12-24T14:13",
-   "medido": "2026-12-28T21:01",
+   "medido": "2026-12-29T21:02",
    "views": 0,
    "reach": 0,
    "likes": 0,
@@ -64,7 +69,7 @@
   "p21": {
    "tipo": "post",
    "saiu": "2026-12-24T17:23",
-   "medido": "2026-12-28T21:01",
+   "medido": "2026-12-29T21:02",
    "views": 0,
    "reach": 0,
    "likes": 0,
@@ -77,7 +82,7 @@
   "p11": {
    "tipo": "post",
    "saiu": "2026-12-25T12:01",
-   "medido": "2026-12-28T21:01",
+   "medido": "2026-12-29T21:02",
    "views": 0,
    "reach": 0,
    "likes": 0,
@@ -90,9 +95,9 @@
   "p61": {
    "tipo": "post",
    "saiu": "2026-12-25T18:01",
-   "medido": "2026-12-28T21:01",
-   "views": 0,
-   "reach": 0,
+   "medido": "2026-12-29T21:02",
+   "views": 1,
+   "reach": 1,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -103,10 +108,10 @@
   "p07": {
    "tipo": "post",
    "saiu": "2026-12-26T12:01",
-   "medido": "2026-12-28T21:01",
-   "views": 0,
-   "reach": 0,
-   "likes": 0,
+   "medido": "2026-12-29T21:02",
+   "views": 1,
+   "reach": 1,
+   "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0,
@@ -116,21 +121,21 @@
   "r01": {
    "tipo": "reel",
    "saiu": "2026-12-26T19:01",
-   "medido": "2026-12-28T21:01",
-   "views": 91,
-   "reach": 82,
+   "medido": "2026-12-29T21:02",
+   "views": 92,
+   "reach": 83,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
-   "ig_reels_avg_watch_time": 3564
+   "ig_reels_avg_watch_time": 3605
   },
   "p01": {
    "tipo": "post",
    "saiu": "2026-12-27T10:01",
-   "medido": "2026-12-28T21:01",
-   "views": 0,
-   "reach": 0,
+   "medido": "2026-12-29T21:02",
+   "views": 1,
+   "reach": 1,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -141,21 +146,21 @@
   "r03": {
    "tipo": "reel",
    "saiu": "2026-12-27T18:01",
-   "medido": "2026-12-28T21:01",
-   "views": 161,
-   "reach": 120,
+   "medido": "2026-12-29T21:02",
+   "views": 163,
+   "reach": 121,
    "likes": 4,
    "comments": 0,
    "shares": 0,
    "saved": 0,
-   "ig_reels_avg_watch_time": 6116
+   "ig_reels_avg_watch_time": 6121
   },
   "p10": {
    "tipo": "post",
    "saiu": "2026-12-28T08:01",
-   "medido": "2026-12-28T21:01",
-   "views": 0,
-   "reach": 0,
+   "medido": "2026-12-29T21:02",
+   "views": 1,
+   "reach": 1,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -166,15 +171,40 @@
   "r12": {
    "tipo": "reel",
    "saiu": "2026-12-28T19:01",
-   "medido": "2026-12-28T21:01",
-   "views": 138,
-   "reach": 105,
+   "medido": "2026-12-29T21:02",
+   "views": 143,
+   "reach": 115,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0,
-   "ig_reels_avg_watch_time": 4768
+   "ig_reels_avg_watch_time": 4899
+  },
+  "p03": {
+   "tipo": "post",
+   "saiu": "2026-12-29T18:01",
+   "medido": "2026-12-29T21:02",
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "follows": 0,
+   "profile_visits": 0
+  },
+  "r07": {
+   "tipo": "reel",
+   "saiu": "2026-12-29T21:01",
+   "medido": "2026-12-29T21:02",
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "ig_reels_avg_watch_time": 0
   }
  },
- "medido_em": "2026-12-28T21:01-03:00"
+ "medido_em": "2026-12-29T21:02-03:00"
 }
